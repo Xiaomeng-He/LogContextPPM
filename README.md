@@ -5,26 +5,29 @@ This repository contains the code for the paper **"Exploiting Event Log Context 
 ## Repository Structure
 
 ```
-├── Data/                          event logs (.csv or .zip)
+├── Data/                          
 ├── Preprocessing/
-│   ├── dataset_configs.yml        tensor creation settings per dataset
-│   ├── create_tensor_pipeline.py  event log -> tensors
-│   ├── preprocessing.py           cleaning, SOC/EOC insertion, time features, encoding, standardization
-│   ├── train_test_split.py        time-based train/validation/test split
-│   └── create_prefix_suffix.py    log prefix, trace prefix and suffix tensors
+│   ├── dataset_configs.yml       
+│   ├── create_tensor_pipeline.py  
+│   ├── preprocessing.py           
+│   ├── train_test_split.py        
+│   └── create_prefix_suffix.py    
 ├── Models/
 │   ├── LSTM/
-│   │   ├── LSTM_hparams.yml       LSTM settings per dataset
+│   │   ├── LSTM_hparams.yml       
 │   │   ├── LSTM_pipeline.py
 │   │   └── create_LSTM.py
 │   ├── Transformer/
 │   │   ├── Transformer_hparams.yml
 │   │   ├── Transformer_pipeline.py
 │   │   └── create_Transformer.py
-│   ├── pipeline.py                train, checkpoint and evaluate one model
-│   ├── train_evaluate.py          training loop, losses and metrics
+│   ├── pipeline.py                
+│   ├── train_evaluate.py          
 │   ├── config.py
 │   └── utils.py
+├── Supplementary Materials/
+│   ├── Comparison with Intra-Case Baseline.md
+│   └── Comparison with Inter-Case Baseline.md   
 └── main.py
 ```
 
