@@ -74,6 +74,3 @@ python main.py --dataset BPIC12 --model LSTM --skip_tensors --seeds 1 2 3 4 5 6 
 # re-evaluate the remaining time checkpoint of seed 2
 python main.py --dataset BPIC12 --model Transformer --task rm --skip_tensors --eval_only --seeds 2
 ```
-
-Alternatively, edit `ExperimentConfig` in `main.py` and call `run_experiment(config)`.
-This generates a synthetic event log (`Data/toy.csv`), creates its tensors and trains and evaluates both models on both tasks for 3 epochs (dataset key `TOY`).
